@@ -13,8 +13,9 @@ Semana 3 31/01 a 02/02
 
 En esta semana vimos que un script es un conjunto de comandos que automatiza tareas en una computadora. Se escriben en lenguajes como Bash, Python o JavaScript y son útiles para automatizar procesos, realizar tareas repetitivas y gestionar archivos y recursos del sistema. Son fáciles de editar y ejecutar en diferentes entornos porque son simplemente texto plano.
 
+RESUMEN DE LA HISTORIA DE SISTEMAS
 
-
+Los sistemas POSIX surgieron en la década de 1980 para asegurar la compatibilidad entre diferentes variantes de sistemas operativos UNIX y facilitar la portabilidad de aplicaciones entre ellos. El IEEE estableció estándares a través del comité IEEE 1003, que resultó en la creación de la familia de estándares POSIX. Los hitos incluyen la publicación de POSIX.1 en 1990, seguido de POSIX.1b y POSIX.1c para abordar áreas específicas como sistemas en tiempo real. POSIX.2 amplió las funcionalidades y añadió una interfaz de línea de comandos extendida en 1993. Con el crecimiento de sistemas basados en UNIX como Linux, la adopción de los estándares POSIX se hizo más común, y a lo largo del tiempo se han realizado múltiples revisiones y extensiones para adaptarse a nuevas tecnologías y requisitos.
 
  
 
